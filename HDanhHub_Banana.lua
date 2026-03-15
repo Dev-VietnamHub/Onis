@@ -291,7 +291,7 @@ pcall(function()
     if Library.SetTheme then
         Library:SetTheme({
             Background         = Color3.fromRGB(40, 0, 0),
-            Accent             = Color3.fromRGB(255, 20, 147),
+            Accent             = Color3.fromRGB(255, 0, 0),
             PrimaryText        = Color3.fromRGB(255, 255, 255),
             SecondaryText      = Color3.fromRGB(255, 220, 230),
             Divider            = Color3.fromRGB(255, 105, 180),
