@@ -302,8 +302,8 @@ pcall(function()
             Toggle             = Color3.fromRGB(255, 0, 0),
             ToggleBackground   = Color3.fromRGB(80, 0, 0),
             Dropdown           = Color3.fromRGB(150, 0, 0),
-            DropdownBackground = Color3.fromRGB(150, 0, 0),
-            Scrollbar          = Color3.fromRGB(60, 0, 0),
+            DropdownBackground = Color3.fromRGB(60, 0, 0),
+            Scrollbar          = Color3.fromRGB(255, 0, 0),
             Outline            = Color3.fromRGB(180, 0, 0),
             Shadow             = Color3.fromRGB(60, 0, 0),
         })
