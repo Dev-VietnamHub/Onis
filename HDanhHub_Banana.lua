@@ -285,7 +285,7 @@ Tabs = {
 }
 
 -- ==========================================
--- ĐỔI MÀU HỒNG CHO TOÀN BỘ UI
+-- ĐỔI MÀU ĐỎ CHO TOÀN BỘ UI
 -- ==========================================
 pcall(function()
     if Library.SetTheme then
@@ -293,19 +293,19 @@ pcall(function()
             Background         = Color3.fromRGB(40, 0, 0),
             Accent             = Color3.fromRGB(255, 0, 0),
             PrimaryText        = Color3.fromRGB(255, 255, 255),
-            SecondaryText      = Color3.fromRGB(255, 220, 230),
-            Divider            = Color3.fromRGB(255, 105, 180),
-            Header             = Color3.fromRGB(220, 20, 90),
-            Box                = Color3.fromRGB(255, 145, 175),
-            Button             = Color3.fromRGB(255, 20, 147),
-            Hover              = Color3.fromRGB(255, 80, 160),
-            Toggle             = Color3.fromRGB(255, 20, 147),
-            ToggleBackground   = Color3.fromRGB(255, 182, 193),
-            Dropdown           = Color3.fromRGB(255, 145, 175),
-            DropdownBackground = Color3.fromRGB(255, 182, 193),
-            Scrollbar          = Color3.fromRGB(255, 20, 147),
-            Outline            = Color3.fromRGB(255, 105, 180),
-            Shadow             = Color3.fromRGB(180, 0, 80),
+            SecondaryText      = Color3.fromRGB(255, 200, 200),
+            Divider            = Color3.fromRGB(180, 0, 0),
+            Header             = Color3.fromRGB(200, 0, 0),
+            Box                = Color3.fromRGB(120, 0, 0),
+            Button             = Color3.fromRGB(255, 0, 0),
+            Hover              = Color3.fromRGB(255, 60, 60),
+            Toggle             = Color3.fromRGB(255, 0, 0),
+            ToggleBackground   = Color3.fromRGB(80, 0, 0),
+            Dropdown           = Color3.fromRGB(150, 0, 0),
+            DropdownBackground = Color3.fromRGB(150, 0, 0),
+            Scrollbar          = Color3.fromRGB(60, 0, 0),
+            Outline            = Color3.fromRGB(180, 0, 0),
+            Shadow             = Color3.fromRGB(60, 0, 0),
         })
     end
 
