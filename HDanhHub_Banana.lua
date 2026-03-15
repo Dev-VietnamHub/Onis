@@ -290,7 +290,7 @@ Tabs = {
 pcall(function()
     if Library.SetTheme then
         Library:SetTheme({
-            Background         = Color3.fromRGB(255, 182, 193),
+            Background         = Color3.fromRGB(40, 0, 0),
             Accent             = Color3.fromRGB(255, 20, 147),
             PrimaryText        = Color3.fromRGB(255, 255, 255),
             SecondaryText      = Color3.fromRGB(255, 220, 230),
